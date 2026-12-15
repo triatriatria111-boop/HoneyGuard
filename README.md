@@ -94,3 +94,10 @@ Users can enter a Solana token contract address to retrieve token market informa
 Market data provided by CoinGecko API.
 
 https://www.coingecko.com/
+## Screenshots
+
+### HoneyGuard Home
+![HoneyGuard Home](screenshots/honeyguard-home.png)
+
+### Token Analysis
+![Token Analysis](screenshots/token-analysis.png)
