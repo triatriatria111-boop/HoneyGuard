@@ -84,3 +84,8 @@ Always conduct your own research before trading.
 ---
 
 **Built with curiosity and a mission to make meme coin trading more informed. 🐷**
+## Data Attribution
+
+Market data provided by CoinGecko API.
+
+https://www.coingecko.com/
