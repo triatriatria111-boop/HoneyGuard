@@ -84,6 +84,11 @@ Always conduct your own research before trading.
 ---
 
 **Built with curiosity and a mission to make meme coin trading more informed. 🐷**
+## Solana Integration
+
+HoneyGuard is designed for the Solana ecosystem.
+
+Users can enter a Solana token contract address to retrieve token market information through CoinGecko's Solana onchain data API.
 ## Data Attribution
 
 Market data provided by CoinGecko API.
